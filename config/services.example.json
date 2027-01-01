@@ -1,0 +1,31 @@
+[
+  {
+    "name": "example-website",
+    "type": "http",
+    "target": "https://example.com/",
+    "timeout_seconds": 5,
+    "expected_status": 200
+  },
+  {
+    "name": "example-api-health",
+    "type": "http",
+    "target": "http://example.com/health",
+    "port": 80,
+    "timeout_seconds": 3.5,
+    "expected_status": 204
+  },
+  {
+    "name": "local-database",
+    "type": "tcp",
+    "target": "127.0.0.1",
+    "port": 5432,
+    "timeout_seconds": 2
+  },
+  {
+    "name": "documentation-host",
+    "type": "tcp",
+    "target": "192.0.2.1",
+    "port": 22,
+    "timeout_seconds": 2.5
+  }
+]
